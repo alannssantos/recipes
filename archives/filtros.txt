@@ -11,6 +11,9 @@ www1.folha.uol.com.br###c-top-signup-inner
 www1.folha.uol.com.br##.block.block--pub-super
 www1.folha.uol.com.br##div.c-subscribe-ads.c-subscribe-ads--azul:nth-of-type(2)
 
+!Super Interenssante.
+||super.abril.com.br/wp-content/plugins/abril-plugins/abril-paywall/*
+
 ! YouTube Shorts estética.
 m.youtube.com##ytm-pivot-bar-item-renderer:nth-of-type(2)
 m.youtube.com##ytm-pivot-bar-item-renderer:nth-of-type(2)
