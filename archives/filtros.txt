@@ -1,6 +1,9 @@
 ! Title: Filtros ASS
 
 ! Folha de São Paulo.
+||paywall.folha.uol.com.br/*
+||static.folha.uol.com.br/paywall/*
+@@||paywall.folha.uol.com.br/status.php^$document
 www1.folha.uol.com.br##.c-ai-bar-rail
 www1.folha.uol.com.br###comentarios > footer:nth-of-type(1) > .rs_skip
 
