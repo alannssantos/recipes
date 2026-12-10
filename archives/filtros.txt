@@ -14,6 +14,7 @@ www1.folha.uol.com.br##div.c-subscribe-ads.c-subscribe-ads--azul:nth-of-type(2)
 !Super Interenssante.
 ||super.abril.com.br/wp-content/plugins/abril-plugins/abril-paywall/*
 super.abril.com.br###mais_lidas_marfeel_single
+super.abril.com.br##.ads.after-text.noreadme-audima
 super.abril.com.br##.noreadme-audima.block.newsletter.single-newsletter
 
 ! YouTube Shorts estética.
