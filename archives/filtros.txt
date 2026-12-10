@@ -35,3 +35,23 @@ m.youtube.com##ytm-pivot-bar-item-renderer:nth-of-type(2)
 m.youtube.com##ytm-pivot-bar-item-renderer:nth-of-type(2)
 m.youtube.com##yt-tab-shape.ytTabShapeHost.ytTabShapeHostClickable:nth-of-type(3)
 www.youtube.com##yt-tab-shape.ytTabShapeHost.ytTabShapeHostClickable:nth-of-type(3)
+
+! Uol Notícias.
+noticias.uol.com.br##.header-top-wrapper > div:nth-of-type(1) > .campaign-container > div:nth-of-type(1) > div:nth-of-type(1) > .jupiter-ads > .solar-ads.main.has-bg > .ads-content
+noticias.uol.com.br##.solar-ads.main.has-bg.py-150
+noticias.uol.com.br##.uolpd-video-inarticle.my-150
+noticias.uol.com.br##.mt-50-lg.mb-250-lg.mb-50-xs.jupiter-ads > .solar-ads.main.py-150
+noticias.uol.com.br##.content.p-150
+noticias.uol.com.br##.mt-200-lg.jupiter-ads.row > .solar-ads.main.py-150
+
+! Metrópolis
+www.metropoles.com##div.conteudoNoticia_articleInlineAd__GC8Zm:nth-of-type(1)
+www.metropoles.com##div.conteudoNoticia_articleInlineAd__GC8Zm:nth-of-type(2) > .conteudoNoticia_articleInlineAdChrome__IkHHd
+www.metropoles.com##div.conteudoNoticia_articleInlineAd__GC8Zm:nth-of-type(3)
+www.metropoles.com##div.conteudoNoticia_articleInlineAd__GC8Zm:nth-of-type(6)
+www.metropoles.com##div.conteudoNoticia_articleInlineAd__GC8Zm:nth-of-type(7)
+www.metropoles.com##div.conteudoNoticia_articleInlineAd__GC8Zm:nth-of-type(8)
+www.metropoles.com##div.conteudoNoticia_articleInlineAd__GC8Zm:nth-of-type(9)
+www.metropoles.com##.alignment-list__video-box.max-w-full.w-full.min-w-0
+www.metropoles.com##.alignment-list__video-box.max-w-full.w-auto.md\:w-full
+www.metropoles.com##.flex.justify-center.items-center.gap-3.px-3.py-2\.5.bg-green-500.text-white\!.no-underline\!.font-bold.rounded-full.my-4
