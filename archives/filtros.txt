@@ -9,6 +9,7 @@ www1.folha.uol.com.br###comentarios > footer:nth-of-type(1) > .rs_skip
 www1.folha.uol.com.br###top-signup-close
 www1.folha.uol.com.br###c-top-signup-inner
 www1.folha.uol.com.br##.block.block--pub-super
+www1.folha.uol.com.br##div.c-subscribe-ads.c-subscribe-ads--azul:nth-of-type(2)
 
 ! YouTube Shorts estética.
 m.youtube.com##ytm-pivot-bar-item-renderer:nth-of-type(2)
