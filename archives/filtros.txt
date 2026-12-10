@@ -16,6 +16,7 @@ www1.folha.uol.com.br##div.c-subscribe-ads.c-subscribe-ads--azul:nth-of-type(2)
 super.abril.com.br###mais_lidas_marfeel_single
 super.abril.com.br##.ads.after-text.noreadme-audima
 super.abril.com.br##.noreadme-audima.block.newsletter.single-newsletter
+super.abril.com.br##.noreadme-audima.mobile-assine.mobile-assine--dynamic.hide-l.on
 
 ! YouTube Shorts estética.
 m.youtube.com##ytm-pivot-bar-item-renderer:nth-of-type(2)
