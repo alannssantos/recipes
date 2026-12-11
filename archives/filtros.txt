@@ -9,7 +9,7 @@ www1.folha.uol.com.br###comentarios > footer:nth-of-type(1) > .rs_skip
 www1.folha.uol.com.br###top-signup-close
 www1.folha.uol.com.br###c-top-signup-inner
 www1.folha.uol.com.br##.block.block--pub-super
-www1.folha.uol.com.br##div.c-subscribe-ads.c-subscribe-ads--azul:nth-of-type(2)
+www1.folha.uol.com.br##div.c-subscribe-ads.c-subscribe-ads--azul
 
 !Super Interenssante.
 ||super.abril.com.br/wp-content/plugins/abril-plugins/abril-paywall/*
@@ -32,26 +32,28 @@ oglobo.globo.com##.block__subpane--advertising.block__subpane
 
 ! YouTube Shorts estética.
 m.youtube.com##ytm-pivot-bar-item-renderer:nth-of-type(2)
-m.youtube.com##ytm-pivot-bar-item-renderer:nth-of-type(2)
 m.youtube.com##yt-tab-shape.ytTabShapeHost.ytTabShapeHostClickable:nth-of-type(3)
 www.youtube.com##yt-tab-shape.ytTabShapeHost.ytTabShapeHostClickable:nth-of-type(3)
 
 ! Uol Notícias.
 noticias.uol.com.br##.header-top-wrapper > div:nth-of-type(1) > .campaign-container > div:nth-of-type(1) > div:nth-of-type(1) > .jupiter-ads > .solar-ads.main.has-bg > .ads-content
-noticias.uol.com.br##.solar-ads.main.has-bg.py-150
-noticias.uol.com.br##.uolpd-video-inarticle.my-150
+noticias.uol.com.br##.solar-ads.main.has-bg
+www.uol.com.br##.solar-ads.main.has-bg
 noticias.uol.com.br##.mt-50-lg.mb-250-lg.mb-50-xs.jupiter-ads > .solar-ads.main.py-150
+www.uol.com.br##.mt-200-lg.jupiter-ads.row > .solar-ads.main.py-150
 noticias.uol.com.br##.content.p-150
 noticias.uol.com.br##.mt-200-lg.jupiter-ads.row > .solar-ads.main.py-150
+www.uol.com.br##.content.p-150
+www.uol.com.br##.uolpd-video-inarticle.my-150
+
+! Veja.
+veja.abril.com.br##.noreadme-audima.mobile-assine.mobile-assine--dynamic.hide-l.on
+veja.abril.com.br###relacionadas_marfeel_single
+veja.abril.com.br###mais_lidas_marfeel_single
+veja.abril.com.br##.ads.after-text.noreadme-audima
 
 ! Metrópolis
-www.metropoles.com##div.conteudoNoticia_articleInlineAd__GC8Zm:nth-of-type(1)
-www.metropoles.com##div.conteudoNoticia_articleInlineAd__GC8Zm:nth-of-type(2)
-www.metropoles.com##div.conteudoNoticia_articleInlineAd__GC8Zm:nth-of-type(3)
-www.metropoles.com##div.conteudoNoticia_articleInlineAd__GC8Zm:nth-of-type(6)
-www.metropoles.com##div.conteudoNoticia_articleInlineAd__GC8Zm:nth-of-type(7)
-www.metropoles.com##div.conteudoNoticia_articleInlineAd__GC8Zm:nth-of-type(8)
-www.metropoles.com##div.conteudoNoticia_articleInlineAd__GC8Zm:nth-of-type(9)
+www.metropoles.com##div.conteudoNoticia_articleInlineAd__GC8Zm
 www.metropoles.com##.alignment-list__video-box.max-w-full.w-full.min-w-0
 www.metropoles.com##.alignment-list__video-box.max-w-full.w-auto.md\:w-full
 www.metropoles.com##.flex.justify-center.items-center.gap-3.px-3.py-2\.5.bg-green-500.text-white\!.no-underline\!.font-bold.rounded-full.my-4
