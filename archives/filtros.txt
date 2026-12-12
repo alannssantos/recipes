@@ -1,4 +1,4 @@
-! Title: Filtros ASS
+! Title: Filtros (Alann)
 
 ! Folha de São Paulo.
 ||paywall.folha.uol.com.br/*
